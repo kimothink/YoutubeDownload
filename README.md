@@ -4,7 +4,7 @@ This repository hosts YoutubeDownload setup releases.
 
 Current release asset path:
 
-`https://github.com/kimothink/YoutubeDownload/releases/download/v1.0.0/YoutubeDownload-Setup-1.0.0.exe`
+`https://github.com/kimothink/YoutubeDownload/releases/download/v1.0.2/YoutubeDownload-Setup-1.0.2.exe`
 
 The update manifest is hosted at:
 
